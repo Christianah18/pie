@@ -1,0 +1,53 @@
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    display: flex;
+    position: fixed;
+    background-color: white;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 100px;
+    margin-bottom: 100px;
+}
+ .container{
+    /* display: flex;
+    justify-content: left;
+    background-color: blue;
+    width: 100%;
+    height: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 60px; */
+    display: flex;
+    position: fixed;
+    /* background-color: blue; */
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 100px;
+    margin-bottom: 100px;
+ }
+ .keg{
+    width: 50%;
+    height: 100px;
+    margin-left: 45px;
+    margin-top: 30px;
+ }
+ .image{
+   display: flex;
+   gap: 30px;
+   padding-left: 20px;
+   padding-top: 30px;
+   list-style: none;
+   font-size: 20px;
+ }
+ a{
+   text-decoration: none;
+   color: black;
+   display: flex;
+ }
